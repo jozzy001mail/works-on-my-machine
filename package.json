@@ -1,0 +1,1 @@
+{"description":"One line: the excuse after it works on my machine, naming the exact things only this laptop has","license":"MIT","main":"main.ts","name":"works-on-my-machine","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
